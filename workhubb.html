@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Have a Good Day at Work!</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #f9d423, #ff4e50);
+      color: white;
+      text-align: center;
+      padding-top: 100px;
+      transition: background 0.5s ease;
+    }
+
+    h1 {
+      font-size: 3em;
+      animation: bounce 1s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 10px;
+      background-color: white;
+      color: #ff4e50;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 1.5em;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌞 Have a Good Day at Work! 🌈</h1>
+  <button onclick="changeMessage()">Click for a Boost!</button>
+  <div id="message"></div>
+
+  <script>
+    const messages = [
+      "You're going to crush it today 💪",
+      "Coffee ☕ + Confidence = Success!",
+      "Your brilliance is showing ✨",
+      "Work hard, nap harder 😴 (later!)",
+      "You're unstoppable today 🚀"
+    ];
+
+    function changeMessage() {
+      const msg = messages[Math.floor(Math.random() * messages.length)];
+      document.getElementById("message").textContent = msg;
+    }
+  </script>
+</body>
+</html>
